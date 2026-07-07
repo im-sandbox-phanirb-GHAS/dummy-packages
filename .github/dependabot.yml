@@ -6,7 +6,8 @@
 version: 2
 updates:
   - package-ecosystem: "npm" # See documentation for possible values
-    directory: "/javascript" # Location of package manifests
+    directories: # Manifests live in nested version folders, not /javascript directly
+      - "/javascript/**/*"
     schedule:
       interval: "weekly"
     commit-message:
@@ -20,7 +21,8 @@ updates:
 
     
   - package-ecosystem: bundler
-    directory: "/ruby"
+    directories:
+      - "/ruby/**/*"
     schedule:
       interval: "weekly"
     commit-message:
