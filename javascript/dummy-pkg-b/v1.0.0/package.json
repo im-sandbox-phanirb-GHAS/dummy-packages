@@ -5,6 +5,6 @@
   "author": "Dependabot",
   "license": "MIT",
   "dependencies": {
-    "@dependabot/dummy-pkg-a": "<2.0.0"
+    "@dependabot/dummy-pkg-a": "<3.0.0"
   }
 }
