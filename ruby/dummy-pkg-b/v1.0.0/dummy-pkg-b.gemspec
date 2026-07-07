@@ -6,5 +6,5 @@ Gem::Specification.new do |spec|
   spec.license  = "MIT"
   spec.email    = "support@dependabot.com"
   spec.homepage = "http://github.com/dependabot/dummy-packages"
-  spec.add_runtime_dependency "dummy-pkg-a", "< 2.0.0"
+  spec.add_runtime_dependency "dummy-pkg-a", "< 3.0.0"
 end
